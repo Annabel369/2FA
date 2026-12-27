@@ -198,7 +198,7 @@ Access Denied: If you see this message on the Web, make sure the Python Agent is
 Viewing Seeds: In the vault, words are numbered from 1 to 24 and organized in 3 columns on the display to make typing them into wallets like MetaMask or Ledger easier.
 
 <img width="629" height="589" alt="image" src="https://github.com/user-attachments/assets/243d8eeb-8935-4c58-8e77-f56b20226d0e" />
-Example: 192.168.100.38,192.168.100.190,aa80::aa94:32aa:e867:623
+Example: 192.168.0.100,192.168.0.100,fe80::1
 
 Or block access to everyone on the home or corporate intranet.
 
@@ -208,7 +208,7 @@ Or block access to everyone on the home or corporate intranet.
 
 
 
-ftp://creeper:1234@192.168.100.49/
+ftp://USUARIO:SENHA@IP_DO_ESP32
 
 <img width="1191" height="327" alt="image" src="https://github.com/user-attachments/assets/c1a8d30b-6931-47af-a48e-48e8c2db86a6" />
 
